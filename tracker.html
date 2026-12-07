@@ -615,7 +615,8 @@
 
       const postedLabel = unverified ? "date unverified" : posting.date_posted;
       const key = storageKey(posting);
-      const applied = localStorage.getItem(key) === "true";
+      let applied = false;
+      try { applied = localStorage.getItem(key) === "true"; } catch (e) {}
       const empType = posting.employment_type === "internship" ? "internship" : "full-time";
 
       tr.innerHTML = `
@@ -641,7 +642,7 @@
 
       const checkbox = tr.querySelector(".applied-checkbox");
       checkbox.addEventListener("change", () => {
-        localStorage.setItem(key, checkbox.checked ? "true" : "false");
+        try { localStorage.setItem(key, checkbox.checked ? "true" : "false"); } catch (e) {}
       });
 
       tbody.appendChild(tr);
