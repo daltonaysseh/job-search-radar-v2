@@ -1937,5 +1937,544 @@
     "role": "Equity Research Analyst",
     "first_seen": "2026-12-07",
     "note": "rejected: 5+ yrs"
+  },
+  {
+    "link": "https://higher.gs.com/roles/184069",
+    "company": "Goldman Sachs",
+    "role": "Global Investment Research, Equity Research - Summer Associate (2027 Americas)",
+    "first_seen": "2026-12-14",
+    "note": "added"
+  },
+  {
+    "link": "https://www.builtinnyc.com/job/associate-analyst/11460208",
+    "company": "The Buckingham Research Group",
+    "role": "Associate Analyst (Equity Research)",
+    "first_seen": "2026-12-14",
+    "note": "added"
+  },
+  {
+    "link": "https://www.themuse.com/jobs/jpmorganchase/2027-commercial-investment-bank-markets-fulltime-analyst-program-research",
+    "company": "JPMorgan",
+    "role": "2027 Commercial & Investment Bank Markets Full-time Analyst Program - Research",
+    "first_seen": "2026-12-14",
+    "note": "added"
+  },
+  {
+    "link": "https://www.tealhq.com/job/equity-research-fellowship-genetic-medicine_7ea1a83d69b7db32a9b59059940eab3a14490",
+    "company": "Leerink Partners",
+    "role": "Equity Research Fellowship - Genetic Medicine",
+    "first_seen": "2026-12-14",
+    "note": "rejected: qualifications text not visible (possible PhD/MD requirement); revisit manually"
+  },
+  {
+    "link": "https://careers.societegenerale.com/en/sg_careers_offers_entity/95346",
+    "company": "AllianceBernstein",
+    "role": "Bernstein Senior Research Associate (Campus, MBA), 2027 Start",
+    "first_seen": "2026-12-14",
+    "note": "rejected: MBA-level campus hire, qualifications text not visible"
+  },
+  {
+    "link": "https://careers.societegenerale.com/en/sg_careers_offers_entity/94575",
+    "company": "AllianceBernstein",
+    "role": "Bernstein Senior Research Associate (MBA campus) - older req",
+    "first_seen": "2026-12-14",
+    "note": "rejected: published 2026-07-13, outside window"
+  },
+  {
+    "link": "https://careers.societegenerale.com/en/sg_careers_offers_entity/94572",
+    "company": "AllianceBernstein",
+    "role": "Bernstein Research Associate (Campus) 2027 - older req",
+    "first_seen": "2026-12-14",
+    "note": "rejected: duplicate of 95344, published 2026-07-13"
+  },
+  {
+    "link": "https://careers.societegenerale.com/en/sg_careers_offers_entity/94571",
+    "company": "AllianceBernstein",
+    "role": "Bernstein Summer Research Associate - older req",
+    "first_seen": "2026-12-14",
+    "note": "rejected: published 2026-07-13, duplicate of 95343"
+  },
+  {
+    "link": "https://careers.societegenerale.com/en/sg_careers_offers_entity/94573",
+    "company": "AllianceBernstein",
+    "role": "Bernstein Summer Senior Research Associate - older req",
+    "first_seen": "2026-12-14",
+    "note": "rejected: duplicate of 95345"
+  },
+  {
+    "link": "https://ieor.berkeley.edu/jobs/technology-media-telecom-analyst-at-hedge-fund-graduate-level-at-atika-capital-management-llc",
+    "company": "Atika Capital Management",
+    "role": "Technology Media Telecom Analyst at Hedge Fund (Graduate Level)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: requires graduate engineering/CS degree + prior engineering/software work; date unknown"
+  },
+  {
+    "link": "https://builtin.com/job/foo-analyst-iii-active-investing-equity/9143788",
+    "company": "Invesco",
+    "role": "FOO Analyst III, Active Investing Equity",
+    "first_seen": "2026-12-14",
+    "note": "rejected: front office operations, experienced"
+  },
+  {
+    "link": "https://careers.blackrock.com/job/new-york/2027-quantitative-masters-internship-program-investments-portfolio-management-new-york/45831/100661849424",
+    "company": "BlackRock",
+    "role": "2027 Quantitative Master's Internship, Investments - Portfolio Management",
+    "first_seen": "2026-12-14",
+    "note": "rejected: multi-team quant PM program, not ER-specific"
+  },
+  {
+    "link": "https://careers.blackrock.com/job/new-york/2027-mba-internship-program-investments-portfolio-management-new-york/45831/103537962480",
+    "company": "BlackRock",
+    "role": "2027 MBA Internship, Investments - Direct Private Opportunities",
+    "first_seen": "2026-12-14",
+    "note": "rejected: private markets"
+  },
+  {
+    "link": "https://growthequityinterviewguide.com/job/analyst-hedge-fund-investing-abrams-bison-investments",
+    "company": "Abrams Bison Investments",
+    "role": "2027 Full-Time Hedge Fund Analyst",
+    "first_seen": "2026-12-14",
+    "note": "rejected: DC-area location"
+  },
+  {
+    "link": "https://www.dice.com/job-detail/04d4bb75-a660-4fed-93db-a865af2d840e",
+    "company": "Capital Group",
+    "role": "CAMPUS Rotational Program, Data & Technology Track Summer Associate",
+    "first_seen": "2026-12-14",
+    "note": "rejected: technology track"
+  },
+  {
+    "link": "https://job-boards.eu.greenhouse.io/thirdbridge/jobs/5041391101",
+    "company": "Third Bridge",
+    "role": "Library/Client Services and Surveys roles (Jan 2027)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: not research"
+  },
+  {
+    "link": "https://www.builtinnyc.com/job/mdp-track-associate-equity-analyst-campus/6938541",
+    "company": "Morningstar",
+    "role": "MDP Track: Associate Equity Analyst (Campus)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2026 cohort/Chicago"
+  },
+  {
+    "link": "https://jobs.fidelity.com/en/jobs/2132214/equity-research-associate-intern-hong-kong-summer-2027/",
+    "company": "Fidelity Investments",
+    "role": "Equity Research Associate Intern, Hong Kong, Summer 2027",
+    "first_seen": "2026-12-14",
+    "note": "rejected: not NYC, deadline passed"
+  },
+  {
+    "link": "https://troweprice.gr8people.com/jobs/21629",
+    "company": "T. Rowe Price",
+    "role": "Associate Analyst - Technology (21629)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: Baltimore"
+  },
+  {
+    "link": "https://www.tealhq.com/job/equity-research-associate_7ea1a30b4323e13bfbce71411fe900d855322",
+    "company": "Wellington Management",
+    "role": "Equity Research Associate, Healthcare and Industrials",
+    "first_seen": "2026-12-14",
+    "note": "rejected: Boston, prior experience"
+  },
+  {
+    "link": "https://www.tealhq.com/job/portfolio-associate_7ea1afa881df1d97078d72ad7827890d8e9c1",
+    "company": "Franklin Templeton",
+    "role": "ClearBridge Portfolio Associate",
+    "first_seen": "2026-12-14",
+    "note": "rejected: not research"
+  },
+  {
+    "link": "https://jobs.workable.com/jobs/5a36fdaf-5b9e-4fed-b252-9ad643148501.md",
+    "company": "Janus Henderson",
+    "role": "Research Associate Early Careers / Investment Graduate Programme 2027",
+    "first_seen": "2026-12-14",
+    "note": "rejected: Denver/London"
+  },
+  {
+    "link": "https://builtin.com/job/investment-analyst-long-short-equity-tmt-consumer-client-role/9664155",
+    "company": "(recruiter client)",
+    "role": "Investment Analyst - Long/Short Equity TMT & Consumer",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2+ yrs IB"
+  },
+  {
+    "link": "https://www.careerbuilder.com/job-details/hedge-fund-analyst-new-york-ny--fe1c1434-9010-4afe-aa7d-d58ff5bbcf2e",
+    "company": "Career Launch AI",
+    "role": "Hedge Fund Analyst",
+    "first_seen": "2026-12-14",
+    "note": "rejected: representative recruiter post"
+  },
+  {
+    "link": "https://www.zacks.com/help/careers.php?job=job216",
+    "company": "Zacks Investment Research",
+    "role": "SCR Analyst / Quantitative Analyst",
+    "first_seen": "2026-12-14",
+    "note": "rejected: Chicago area"
+  },
+  {
+    "link": "https://www.builtinnyc.com/job/equity-research-intern-biotechnology/10185404",
+    "company": "Piper Sandler",
+    "role": "Equity Research Intern - Biotechnology",
+    "first_seen": "2026-12-14",
+    "note": "rejected: posted ~2026-01-22, outside 4-month window"
+  },
+  {
+    "link": "https://careers.tufts.edu/jobs/ubs-2027-summer-internship-equity-research-new-york/",
+    "company": "UBS",
+    "role": "2027 Summer Internship - Equity Research - New York",
+    "first_seen": "2026-12-14",
+    "note": "rejected: sister listings expired Sept 2026, likely closed"
+  },
+  {
+    "link": "https://www.builtinnyc.com/job/2027-equity-research-summer-internship/9228099",
+    "company": "Oppenheimer",
+    "role": "2027 Equity Research Summer Internship",
+    "first_seen": "2026-12-14",
+    "note": "rejected: deadline passed 2026-05-29"
+  },
+  {
+    "link": "https://app.joinrunway.io/explore/job/cmkr0cmck026gl704codeldv2",
+    "company": "Truist Securities",
+    "role": "2027 Equity Research Summer Analyst Program - New York",
+    "first_seen": "2026-12-14",
+    "note": "rejected: applications closed"
+  },
+  {
+    "link": "https://www.deshaw.com/careers/fundamental-research-analyst-intern-new-york-summer-2027-5709",
+    "company": "D. E. Shaw",
+    "role": "Fundamental Research Analyst Intern (New York) Summer 2027",
+    "first_seen": "2026-12-14",
+    "note": "rejected: posted 2026-01-09, outside window"
+  },
+  {
+    "link": "https://higher.gs.com/roles/162135",
+    "company": "Goldman Sachs",
+    "role": "GIR ER Payments & Fintech, Associate",
+    "first_seen": "2026-12-14",
+    "note": "rejected: min 6 months ER experience mandatory"
+  },
+  {
+    "link": "https://higher.gs.com/roles/153253",
+    "company": "Goldman Sachs",
+    "role": "GIR ER Healthcare - Tools, Diagnostics, and CRO",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 1+ yrs"
+  },
+  {
+    "link": "https://themuse.com/jobs/goldmansachs/global-investment-research-equity-research-associate-biotechnology-smid-cap",
+    "company": "Goldman Sachs",
+    "role": "GIR ER Biotechnology (SMID Cap) Associate",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 1+ yrs"
+  },
+  {
+    "link": "https://higher.gs.com/roles/164695",
+    "company": "Goldman Sachs",
+    "role": "GIR ER Aerospace & Defense",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no qualifications text"
+  },
+  {
+    "link": "https://higher.gs.com/roles/162137",
+    "company": "Goldman Sachs",
+    "role": "GIR ER roles (no quals visible)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no qualifications text"
+  },
+  {
+    "link": "https://higher.gs.com/roles/162231",
+    "company": "Goldman Sachs",
+    "role": "GIR ER roles (no quals visible)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no qualifications text"
+  },
+  {
+    "link": "https://higher.gs.com/roles/177968",
+    "company": "Goldman Sachs",
+    "role": "GIR ER roles (no quals visible)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no qualifications text"
+  },
+  {
+    "link": "https://higher.gs.com/roles/186848",
+    "company": "Goldman Sachs",
+    "role": "GIR ER roles (no quals visible)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no qualifications text"
+  },
+  {
+    "link": "https://higher.gs.com/roles/156954",
+    "company": "Goldman Sachs",
+    "role": "AWM US Fundamental Equity Sector Research Associate",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no qualifications text, old"
+  },
+  {
+    "link": "https://jobs.anitab.org/companies/morgan-stanley/jobs/78931485-equity-research-associate-fintech-payments",
+    "company": "Morgan Stanley",
+    "role": "ER Associate - Fintech & Payments",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2+ yrs"
+  },
+  {
+    "link": "https://jobs.anitab.org/companies/morgan-stanley/jobs/85936281-equity-research-associate-consumer",
+    "company": "Morgan Stanley",
+    "role": "ER Associate - Consumer",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2-5 yrs"
+  },
+  {
+    "link": "https://jobs.anitab.org/companies/morgan-stanley/jobs/69784698-equity-research-associate-vp-life-insurance",
+    "company": "Morgan Stanley",
+    "role": "ER Associate/VP - Life Insurance",
+    "first_seen": "2026-12-14",
+    "note": "rejected: senior, old"
+  },
+  {
+    "link": "https://jobs.anitab.org/companies/morgan-stanley/jobs/86298487-equity-research-analyst-associate-software",
+    "company": "Morgan Stanley",
+    "role": "ER Analyst/Associate - Software (alt req)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2+ yrs"
+  },
+  {
+    "link": "https://jobs.anitab.org/companies/morgan-stanley/jobs/88074958-equity-research-associate-asset-managers-brokers-and-exchanges",
+    "company": "Morgan Stanley",
+    "role": "ER Associate ABE (alt req)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2+ yrs"
+  },
+  {
+    "link": "https://careers.bankofamerica.com/en-us/job-detail/26020604/equity-research-associate-packaging-paper-forest-products-new-york-new-york-united-states",
+    "company": "Bank of America",
+    "role": "ER Packaging, Paper & Forest Products (26020604)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 404"
+  },
+  {
+    "link": "https://careers.bankofamerica.com/en-us/job-detail/26006316/analyst-associate-equity-research-internet-new-york-new-york-united-states",
+    "company": "Bank of America",
+    "role": "ER Internet (26006316)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 404"
+  },
+  {
+    "link": "https://careers.bankofamerica.com/en-us/job-detail/25024804/analyst-associate-networking-and-cybersecurity-equity-research-new-york-new-york-united-states",
+    "company": "Bank of America",
+    "role": "Networking & Cybersecurity ER (25024804)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2-4 yrs"
+  },
+  {
+    "link": "https://careers.bankofamerica.com/en-us/job-detail/26024396/associate-equity-research-oil-gas-new-york-new-york-united-states",
+    "company": "Bank of America",
+    "role": "Associate ER Oil & Gas (26024396)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 3+ yrs"
+  },
+  {
+    "link": "https://careers.bankofamerica.com/en-us/job-detail/26013131/associate-vp-equity-research-telecommunication-comm-infrastructure-and-comm-software-new-york-new-york-united-states",
+    "company": "Bank of America",
+    "role": "Associate/VP ER Telecom (26013131)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: senior"
+  },
+  {
+    "link": "https://careers.bankofamerica.com/en-us/job-detail/25044049/associate-equity-research-smid-biotech-new-york-new-york-united-states-esomprank-fhnfll0tjh-2",
+    "company": "Bank of America",
+    "role": "Associate ER SMID Biotech (25044049) and other 2025 reqs",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2025 reqs, senior"
+  },
+  {
+    "link": "https://jobs.citi.com/job/new-york/research-associate-technology-and-communications/287/100724663904",
+    "company": "Citigroup",
+    "role": "Research Associate, Technology and Communications (26994967)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 404"
+  },
+  {
+    "link": "https://jobs.citi.com/job/new-york/equity-research-senior-associate-u-s-multi-industry-engineering-and-construction/287/102161049328",
+    "company": "Citigroup",
+    "role": "ER Senior Associate - US Multi-Industry, E&C",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 5-8 yrs"
+  },
+  {
+    "link": "https://jobs.citi.com/job/new-york/equity-research-senior-associate-smid-biotech-assistant-vice-president/287/98473580528",
+    "company": "Citigroup",
+    "role": "ER Senior Associate - SMID Biotech (AVP)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: senior"
+  },
+  {
+    "link": "https://jobs.citi.com/job/new-york/equity-research-senior-associate-tech-and-comms-ai/287/102161076288",
+    "company": "Citigroup",
+    "role": "ER Senior Associate - Tech & Comms AI",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 4-8 yrs"
+  },
+  {
+    "link": "https://jobs.citi.com/job/new-york/equity-research-associate-homebuilding-and-building-products-officer-new-york-ny/287/78921005088",
+    "company": "Citigroup",
+    "role": "ER Associate - Homebuilding & Building Products",
+    "first_seen": "2026-12-14",
+    "note": "rejected: old req"
+  },
+  {
+    "link": "https://search.jobs.barclays/job/new-york/research-analyst/13015/101270804048",
+    "company": "Barclays",
+    "role": "Research Analyst (LatAm macro)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: macro"
+  },
+  {
+    "link": "https://search.jobs.barclays/job/new-york/equity-research-analyst-derivatives/13015/101953772432",
+    "company": "Barclays",
+    "role": "Equity Research Analyst - Derivatives",
+    "first_seen": "2026-12-14",
+    "note": "rejected: experience required"
+  },
+  {
+    "link": "https://search.jobs.barclays/job/new-york/equity-research-metals-and-mining-analyst/13015/90937552496",
+    "company": "Barclays",
+    "role": "ER Metals & Mining Analyst",
+    "first_seen": "2026-12-14",
+    "note": "rejected: old, no entry-level text"
+  },
+  {
+    "link": "https://www.efinancialcareers.com/jobs-United_States-New_York-Equity_Research_Associate_-_Crypto__Digital_Assets.id24461132",
+    "company": "Jefferies",
+    "role": "ER Associate - Crypto & Digital Assets",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 1-3 yrs ER/IB"
+  },
+  {
+    "link": "https://www.efinancialcareers.com/jobs-United_States-New_York-Equity_Research_Associate_-_Biotechnology.id24461306",
+    "company": "Jefferies",
+    "role": "ER Associate - Biotechnology",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 1-2+ yrs"
+  },
+  {
+    "link": "https://www.efinancialcareers.com/jobs-United_States-New_York-Equity_Research_Senior_Associate_-_Aerospace_Defense_AD_and_Airlines.id24619343",
+    "company": "Jefferies",
+    "role": "ER Senior Associates",
+    "first_seen": "2026-12-14",
+    "note": "rejected: senior"
+  },
+  {
+    "link": "https://careers.cfainstitute.org/job/8999739/equity-research-associate-homebuilding-and-building-products-evercore-isi-/",
+    "company": "Evercore ISI",
+    "role": "Research Associate - Homebuilding",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2021"
+  },
+  {
+    "link": "https://baruch.joinhandshake.com/jobs/5908122/share_preview",
+    "company": "RBC Capital Markets",
+    "role": "Research Associate, US Equity Strategy",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 1-3 yrs, old"
+  },
+  {
+    "link": "https://tealhq.com/job/2026-global-markets-associate-equity-research_7191ce50-6f94-4b6d-842a-052d1572337c",
+    "company": "RBC Capital Markets",
+    "role": "2026 Global Markets Associate, Equity Research",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2026 cohort"
+  },
+  {
+    "link": "https://careers-stifel.icims.com/jobs/8567/research-associate-i---energy-%26-power/job",
+    "company": "Stifel",
+    "role": "Research Associate I - Energy & Power (8567)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: St. Louis, not NYC"
+  },
+  {
+    "link": "https://careers-stifel.icims.com/jobs/9793/research-associate-ii---industrials/job",
+    "company": "Stifel",
+    "role": "Research Associate II - Industrials (9793)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: RA II"
+  },
+  {
+    "link": "https://www.builtinnyc.com/job/2027-kbcm-mosaic-group-summer-analyst-new-york-ny/8694893",
+    "company": "KeyBanc Capital Markets",
+    "role": "2027 KBCM Mosaic Group Summer Analyst",
+    "first_seen": "2026-12-14",
+    "note": "rejected: not ER, deadline passed"
+  },
+  {
+    "link": "https://www.tealhq.com/job/equity-research-intern-technology_7ea1a6c524ad461b4d7c71ddef1b601d9a8e0",
+    "company": "Piper Sandler",
+    "role": "Equity Research Intern - Technology",
+    "first_seen": "2026-12-14",
+    "note": "rejected: not NYC"
+  },
+  {
+    "link": "https://job-boards.greenhouse.io/btig27/jobs/8606379002",
+    "company": "BTIG",
+    "role": "ER Analyst/Associate, Consumer",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2-4 yrs"
+  },
+  {
+    "link": "https://job-boards.greenhouse.io/btig27/jobs/8638799002",
+    "company": "BTIG",
+    "role": "ER Analyst/Associate, Energy & Infrastructure",
+    "first_seen": "2026-12-14",
+    "note": "rejected: no clean quals / 5+ yrs"
+  },
+  {
+    "link": "https://builtin.com/job/equity-research-associate-medical-technology-digital-health/2206860",
+    "company": "BTIG",
+    "role": "ER Associate, Medical Technology & Digital Health",
+    "first_seen": "2026-12-14",
+    "note": "rejected: old/no quals"
+  },
+  {
+    "link": "https://sanfrancisco.careers.cfainstitute.org/job/9004077/equity-research-associate-cryptoasset-and-blockchain-/",
+    "company": "Needham & Company",
+    "role": "ER Associate - Cryptoasset & Blockchain",
+    "first_seen": "2026-12-14",
+    "note": "rejected: 2021"
+  },
+  {
+    "link": "https://www.mediabistro.com/jobs/3539417220-internet-consumer-tech-equity-research-associate",
+    "company": "Needham & Company",
+    "role": "Internet & Consumer Tech ER Associate (repost)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: repost of seen role"
+  },
+  {
+    "link": "https://ieor.berkeley.edu/?p=24779",
+    "company": "MoffettNathanson",
+    "role": "Fintech Research Associate",
+    "first_seen": "2026-12-14",
+    "note": "rejected: undated, no quals"
+  },
+  {
+    "link": "https://www.tealhq.com/job/equity-research-intern_7ea1a933068f66319f635b047d09550f0aa7d",
+    "company": "William Blair",
+    "role": "Equity Research Intern - Summer 2027",
+    "first_seen": "2026-12-14",
+    "note": "rejected: Chicago"
+  },
+  {
+    "link": "https://www.careerbuilder.com/job-details/equity-research-analyst-summer-2027-start-milwaukee-wi--3448ea74-2044-4b12-b16b-24807a43e23c",
+    "company": "Baird",
+    "role": "Equity Research Analyst (Summer 2027 Start)",
+    "first_seen": "2026-12-14",
+    "note": "rejected: Milwaukee"
+  },
+  {
+    "link": "https://careers.cfainstitute.org/job/8996980/equity-research-associate-analyst-application-software/",
+    "company": "Raymond James",
+    "role": "ER Associate Analyst - Application Software",
+    "first_seen": "2026-12-14",
+    "note": "rejected: closed 2021"
   }
 ]

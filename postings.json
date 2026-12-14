@@ -126,5 +126,44 @@
     "verification": "unconfirmed",
     "employment_type": "internship",
     "first_seen_unconfirmed": "2026-12-07"
+  },
+  {
+    "company": "Goldman Sachs",
+    "role": "Global Investment Research, Equity Research - Summer Associate (2027 Americas)",
+    "location": "New York City Area, NY",
+    "salary": "not disclosed",
+    "source": "Goldman Sachs Careers (higher.gs.com, via search)",
+    "link": "https://higher.gs.com/roles/184069",
+    "date_posted": "date_unverified",
+    "date_found": "2026-12-14",
+    "verification": "unconfirmed",
+    "employment_type": "internship",
+    "first_seen_unconfirmed": "2026-12-14"
+  },
+  {
+    "company": "The Buckingham Research Group",
+    "role": "Associate Analyst (Equity Research)",
+    "location": "New York, NY",
+    "salary": "not disclosed",
+    "source": "Built In NYC (via search; requires bachelor's + 0-3 yrs ER experience)",
+    "link": "https://www.builtinnyc.com/job/associate-analyst/11460208",
+    "date_posted": "date_unverified",
+    "date_found": "2026-12-14",
+    "verification": "unconfirmed",
+    "employment_type": "full-time",
+    "first_seen_unconfirmed": "2026-12-14"
+  },
+  {
+    "company": "JPMorgan",
+    "role": "2027 Commercial & Investment Bank Markets Full-time Analyst Program - Research",
+    "location": "New York, NY",
+    "salary": "not disclosed",
+    "source": "The Muse mirror (JPMorgan campus posting; covers equity, credit and macro research)",
+    "link": "https://www.themuse.com/jobs/jpmorganchase/2027-commercial-investment-bank-markets-fulltime-analyst-program-research",
+    "date_posted": "date_unverified",
+    "date_found": "2026-12-14",
+    "verification": "unconfirmed",
+    "employment_type": "full-time",
+    "first_seen_unconfirmed": "2026-12-14"
   }
 ]
